@@ -5,18 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Minuka Uduwana · Portfolio</title>
 
-    <!-- ===== FAVICON ===== -->
+    <!-- FAVICON -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23007aff'/%3E%3Ctext x='50' y='72' font-family='Inter, sans-serif' font-size='60' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EM%3C/text%3E%3C/svg%3E" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23007aff'/%3E%3Ctext x='50' y='72' font-family='Inter, sans-serif' font-size='60' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EM%3C/text%3E%3C/svg%3E" />
 
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+
     <style>
-        /* ============================================================
-           APPLE-INSPIRED DESIGN SYSTEM (full, unchanged)
-           ============================================================ */
+
+        /* ===== APPLE-INSPIRED DESIGN SYSTEM ===== */
+
         *,
         *::before,
         *::after {
@@ -46,6 +47,7 @@
             --shadow-sm: 0 2px 16px rgba(0, 0, 0, 0.06);
             --shadow-md: 0 8px 40px rgba(0, 0, 0, 0.08);
             --shadow-lg: 0 16px 60px rgba(0, 0, 0, 0.10);
+
             --radius: 20px;
             --radius-sm: 12px;
             --radius-full: 9999px;
@@ -83,9 +85,19 @@
             transition: background 0.3s, color 0.3s;
         }
 
-        a { text-decoration: none; color: inherit; }
-        ul { list-style: none; }
-        img { max-width: 100%; display: block; }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
 
         .container {
             max-width: 1100px;
@@ -93,9 +105,20 @@
             padding: 0 32px;
         }
 
-        ::-webkit-scrollbar { width: 6px; }
-        ::-webkit-scrollbar-track { background: var(--bg-secondary); }
-        ::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 10px; }
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg-secondary);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--accent);
+            border-radius: 10px;
+        }
+
+        /* ===== BUTTONS ===== */
 
         .btn {
             display: inline-flex;
@@ -119,7 +142,10 @@
             transform: scale(1.02) translateY(-2px);
             box-shadow: 0 8px 32px rgba(0, 122, 255, 0.45);
         }
-        .btn:active { transform: scale(0.98); }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
 
         .btn-outline {
             background: transparent;
@@ -127,13 +153,19 @@
             color: var(--accent);
             box-shadow: none;
         }
+
         .btn-outline:hover {
             background: var(--accent);
             color: #fff;
             box-shadow: 0 8px 32px rgba(0, 122, 255, 0.35);
         }
 
-        .btn-sm { padding: 10px 22px; font-size: 0.82rem; }
+        .btn-sm {
+            padding: 10px 22px;
+            font-size: 0.82rem;
+        }
+
+        /* ===== SECTION HEADERS ===== */
 
         .section-header {
             text-align: center;
@@ -177,6 +209,8 @@
             letter-spacing: -0.01em;
             text-align: center;
         }
+
+        /* ===== NAVIGATION ===== */
 
         nav {
             position: fixed;
@@ -239,8 +273,11 @@
         .nav-links a.active {
             color: var(--text-primary);
         }
+
         .nav-links a:hover::after,
-        .nav-links a.active::after { width: 100%; }
+        .nav-links a.active::after {
+            width: 100%;
+        }
 
         .hamburger {
             display: none;
@@ -261,10 +298,16 @@
         .hamburger.active span:nth-child(1) {
             transform: rotate(45deg) translate(5px, 5px);
         }
-        .hamburger.active span:nth-child(2) { opacity: 0; }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+
         .hamburger.active span:nth-child(3) {
             transform: rotate(-45deg) translate(5px, -5px);
         }
+
+        /* ===== PAGE TRANSITIONS ===== */
 
         .page {
             display: none;
@@ -272,15 +315,24 @@
             min-height: 100vh;
             animation: fadeIn 0.5s ease;
         }
-        .page.active { display: block; }
+
+        .page.active {
+            display: block;
+        }
 
         @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(24px); }
-            to { opacity: 1; transform: translateY(0); }
+            from {
+                opacity: 0;
+                transform: translateY(24px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
 
         .text-justify,
-        .hero-content p,
         .about-text p,
         .project-card .project-body p,
         .contact-info p,
@@ -291,6 +343,7 @@
         }
 
         /* ===== HERO ===== */
+
         .hero {
             min-height: 80vh;
             display: flex;
@@ -335,7 +388,7 @@
             font-weight: 700;
             line-height: 1.05;
             letter-spacing: -0.04em;
-            margin-bottom: 18px;
+            margin-bottom: 24px;
             color: var(--text-primary);
         }
 
@@ -354,6 +407,32 @@
             font-weight: 400;
             letter-spacing: -0.01em;
             line-height: 1.7;
+        }
+
+        /* ===== UPDATED HOMEPAGE INTRODUCTION ===== */
+
+        .hero-introduction {
+            max-width: 540px;
+            margin-bottom: 28px;
+        }
+
+        .hero-content .hero-introduction p {
+            font-size: 1rem;
+            line-height: 1.8;
+            text-align: left;
+            margin-bottom: 18px;
+            max-width: 100%;
+            hyphens: none;
+            color: var(--text-secondary);
+        }
+
+        .hero-introduction p strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        .hero-introduction p:last-child {
+            margin-bottom: 0;
         }
 
         .hero-buttons {
@@ -381,6 +460,7 @@
             font-size: 0.85rem;
             color: var(--text-muted);
             margin-top: 2px;
+            margin-bottom: 0;
             font-weight: 400;
         }
 
@@ -463,6 +543,7 @@
             right: -8%;
             animation-delay: 0.5s;
         }
+
         .hero-image .floating-badge:nth-child(3) {
             bottom: 8%;
             left: -8%;
@@ -470,11 +551,17 @@
         }
 
         @keyframes float {
-            0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-14px); }
+            0%, 100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-14px);
+            }
         }
 
         /* ===== ABOUT ===== */
+
         .about-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -567,6 +654,7 @@
         }
 
         /* ===== SKILLS ===== */
+
         .skills-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -641,6 +729,7 @@
         }
 
         /* ===== RESEARCH ===== */
+
         .research-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -688,6 +777,7 @@
         }
 
         /* ===== PROJECTS ===== */
+
         .project-filters {
             display: flex;
             justify-content: center;
@@ -761,7 +851,9 @@
             transition: var(--transition);
         }
 
-        .project-card:hover .project-thumb .overlay { opacity: 1; }
+        .project-card:hover .project-thumb .overlay {
+            opacity: 1;
+        }
 
         .project-card .project-body {
             padding: 24px 28px 28px;
@@ -821,6 +913,7 @@
         }
 
         /* ===== CONTACT ===== */
+
         .contact-wrapper {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -923,6 +1016,7 @@
         }
 
         /* ===== FOOTER ===== */
+
         footer {
             background: var(--bg-footer);
             padding: 36px 0;
@@ -944,17 +1038,50 @@
         }
 
         /* ===== RESPONSIVE ===== */
+
         @media (max-width: 1024px) {
             .hero .container {
                 grid-template-columns: 1fr;
                 text-align: center;
             }
-            .hero-content p { margin: 0 auto 32px; }
-            .hero-buttons { justify-content: center; }
-            .hero-stats { justify-content: center; }
-            .hero-image .avatar-wrapper { width: 280px; height: 280px; }
-            .about-grid { grid-template-columns: 1fr; }
-            .contact-wrapper { grid-template-columns: 1fr; }
+
+            .hero-content p {
+                margin: 0 auto 32px;
+            }
+
+            .hero-introduction {
+                margin: 0 auto 28px;
+            }
+
+            .hero-content .hero-introduction p {
+                margin: 0 auto 18px;
+                text-align: left;
+            }
+
+            .hero-content .hero-introduction p:last-child {
+                margin-bottom: 0;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .hero-stats {
+                justify-content: center;
+            }
+
+            .hero-image .avatar-wrapper {
+                width: 280px;
+                height: 280px;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+            }
         }
 
         @media (max-width: 768px) {
@@ -974,20 +1101,70 @@
                 transition: var(--transition);
                 backdrop-filter: blur(20px);
             }
-            .nav-links.open { right: 0; }
-            .nav-links a { font-size: 1.1rem; }
-            .hamburger { display: flex; z-index: 1001; }
-            .hero-content h1 { font-size: 2.6rem; }
-            .hero-image .avatar-wrapper { width: 220px; height: 220px; }
-            .hero-image .floating-badge { display: none; }
-            .hero-stats { gap: 28px; }
-            .hero-stats .stat h3 { font-size: 1.4rem; }
-            .page { padding-top: 80px; }
-            .section-header h2 { font-size: 2.2rem; }
-            .projects-grid { grid-template-columns: 1fr; }
-            .contact-form { padding: 24px; }
-            .about-stats-grid { grid-template-columns: 1fr 1fr; }
-            .container { padding: 0 20px; }
+
+            .nav-links.open {
+                right: 0;
+            }
+
+            .nav-links a {
+                font-size: 1.1rem;
+            }
+
+            .hamburger {
+                display: flex;
+                z-index: 1001;
+            }
+
+            .hero-content h1 {
+                font-size: 2.6rem;
+            }
+
+            .hero-content .hero-introduction p {
+                font-size: 0.95rem;
+                line-height: 1.7;
+                margin-bottom: 16px;
+            }
+
+            .hero-image .avatar-wrapper {
+                width: 220px;
+                height: 220px;
+            }
+
+            .hero-image .floating-badge {
+                display: none;
+            }
+
+            .hero-stats {
+                gap: 28px;
+            }
+
+            .hero-stats .stat h3 {
+                font-size: 1.4rem;
+            }
+
+            .page {
+                padding-top: 80px;
+            }
+
+            .section-header h2 {
+                font-size: 2.2rem;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-form {
+                padding: 24px;
+            }
+
+            .about-stats-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .container {
+                padding: 0 20px;
+            }
         }
 
         @media (max-width: 480px) {
@@ -996,22 +1173,42 @@
                 gap: 12px;
                 align-items: center;
             }
-            .about-stats-grid { grid-template-columns: 1fr; }
-            .project-filters { gap: 6px; }
+
+            .about-stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .project-filters {
+                gap: 6px;
+            }
+
             .project-filters button {
                 padding: 6px 16px;
                 font-size: 0.72rem;
             }
-            .hero-content h1 { font-size: 2.2rem; }
+
+            .hero-content h1 {
+                font-size: 2.2rem;
+            }
+
+            .skills-grid,
+            .research-grid {
+                grid-template-columns: 1fr;
+            }
         }
+
     </style>
 </head>
+
 <body>
 
     <!-- ===== NAVIGATION ===== -->
+
     <nav id="navbar">
         <div class="container">
+
             <a class="logo" data-page="home">MU.</a>
+
             <ul class="nav-links" id="navLinks">
                 <li><a class="active" data-page="home">Home</a></li>
                 <li><a data-page="about">About</a></li>
@@ -1020,306 +1217,634 @@
                 <li><a data-page="projects">Projects</a></li>
                 <li><a data-page="contact">Contact</a></li>
             </ul>
+
             <div class="hamburger" id="hamburger">
                 <span></span>
                 <span></span>
                 <span></span>
             </div>
+
         </div>
     </nav>
 
-    <!-- ===== PAGES ===== -->
+    <!-- ===== HOME ===== -->
 
-    <!-- HOME -->
     <section class="page active" id="page-home">
+
         <div class="hero">
+
             <div class="container">
+
                 <div class="hero-content">
+
                     <p class="greeting">👋 Hello, I'm</p>
-                    <h1>Minuka <span class="highlight">Uduwana</span></h1>
-                    <p>
-                        I'm a Pearson BTEC HND Computing student at ANC Education, Colombo, Sri Lanka, with a strong passion for Technology, Computing, Innovative Healthcare and Continuous Learning.
 
-Currently, <strong>I work as a Sales Assistant at Alphatronic Technologies (Pvt) Ltd</strong>, 
-gaining practical experience in <strong>Sales and Marketing while developing my knowledge of the 
-Software, Automation, Electronics & Electrical industry.</strong>
+                    <h1>
+                        Minuka <span class="highlight">Uduwana</span>
+                    </h1>
 
-I aspire to become a <strong>Technology professional and Researcher</strong>, with a particular focus on the intersection of <strong>Technology and Medicine</strong>. 
-My long-term goal is to start my own company, conduct research in Medical Tech and apply my skills in Web development, Web design and Critical Thinking to develop innovative solutions that address medical challenges, improve healthcare 
-and make a meaningful impact on people's lives.
-                    </p>
-                    <div class="hero-buttons">
-                        <a class="btn" data-page="projects"><i class="fas fa-rocket"></i> View My Work</a>
-                        <a class="btn btn-outline" data-page="contact"><i class="fas fa-paper-plane"></i> Contact</a>
+                    <!-- UPDATED INTRODUCTION -->
+
+                    <div class="hero-introduction">
+
+                        <p>
+                            I'm a Pearson BTEC HND Computing student at
+                            ANC Education, Colombo, Sri Lanka, with a
+                            strong passion for
+                            <strong>Technology, Computing, Innovative
+                            Healthcare and Continuous Learning.</strong>
+                        </p>
+
+                        <p>
+                            Currently, I work as a
+                            <strong>Sales Assistant at Alphatronic
+                            Technologies (Pvt) Ltd</strong>, gaining
+                            practical experience in
+                            <strong>Sales and Marketing</strong> while
+                            developing my knowledge of the Software,
+                            Automation, Electronics and Electrical
+                            industries.
+                        </p>
+
+                        <p>
+                            I aspire to become a
+                            <strong>Technology Professional, Researcher
+                            and Entrepreneur.</strong> My long-term goal
+                            is to establish my own company, conduct
+                            research in Medical Technology and apply
+                            my skills in Web Development, Web Design
+                            and Critical Thinking to develop innovative
+                            solutions that address medical challenges,
+                            improve healthcare and make a meaningful
+                            impact on people's lives.
+                        </p>
+
                     </div>
+
+                    <div class="hero-buttons">
+
+                        <a class="btn" data-page="projects">
+                            <i class="fas fa-rocket"></i>
+                            View My Work
+                        </a>
+
+                        <a class="btn btn-outline" data-page="contact">
+                            <i class="fas fa-paper-plane"></i>
+                            Contact
+                        </a>
+
+                    </div>
+
                     <div class="hero-stats">
+
                         <div class="stat">
                             <h3>1+</h3>
                             <p>Year Experience</p>
                         </div>
+
                         <div class="stat">
                             <h3>2+</h3>
                             <p>Projects Built</p>
                         </div>
+
                         <div class="stat">
                             <h3>1+</h3>
                             <p>Team Collaboration</p>
                         </div>
+
                     </div>
+
                 </div>
+
                 <div class="hero-image">
+
                     <div class="avatar-wrapper">
+
                         <div class="avatar-inner">
+
                             <img
                                 src="https://raw.githubusercontent.com/ilovenyc-stealth/Minuka-Portfolio/main/minuka.jpg"
                                 alt="Minuka Uduwana"
                                 onerror="this.classList.add('error')"
                             />
+
                             <i class="fas fa-user-astronaut fallback-icon"></i>
+
                         </div>
+
                         <div class="floating-badge">
-                            <i class="fas fa-brain"></i> AI &amp; ML
+                            <i class="fas fa-brain"></i>
+                            AI &amp; ML
                         </div>
+
                         <div class="floating-badge">
-                            <i class="fas fa-robot"></i> Mechatronics
+                            <i class="fas fa-robot"></i>
+                            Mechatronics
                         </div>
+
                     </div>
+
                 </div>
+
             </div>
+
         </div>
+
     </section>
 
-    <!-- ABOUT -->
+    <!-- ===== ABOUT ===== -->
+
     <section class="page" id="page-about">
+
         <div class="container">
+
             <div class="section-header">
+
                 <span class="badge">About Me</span>
+
                 <h2>Who I Am</h2>
-                <p>Student, Innovator, and Tech Enthusiast on a Mission to Make a Difference.</p>
+
+                <p>
+                    Student, Innovator, and Tech Enthusiast
+                    on a Mission to Make a Difference.
+                </p>
+
             </div>
+
             <div class="about-grid">
+
                 <div class="about-text">
-                    <h3>Building the future, one idea at a time.</h3>
+
+                    <h3>
+                        Building the future, one idea at a time.
+                    </h3>
+
                     <p>
-                        I am <strong>Minuka Sejitha Uduwana</strong>, a <strong>Pearson BTEC HND Computing</strong> student at American National College, Colombo, Sri Lanka, with an academic background in Computing and English. I have a strong interest in <strong>Artificial Intelligence, Machine Learning, Cybersecurity, Software Engineering and Mechatronics</strong>, particularly in exploring how emerging technologies can be transformed into practical solutions for real-world challenges.
+                        I am <strong>Minuka Sejitha Uduwana</strong>,
+                        a <strong>Pearson BTEC HND Computing</strong>
+                        student at American National College, Colombo,
+                        Sri Lanka, with an academic background in
+                        Computing and English. I have a strong interest
+                        in <strong>Artificial Intelligence, Machine
+                        Learning, Cybersecurity, Software Engineering
+                        and Mechatronics</strong>, particularly in
+                        exploring how emerging technologies can be
+                        transformed into practical solutions for
+                        real-world challenges.
                     </p>
+
                     <p>
-                        Currently working at <strong>Alphatronic Technologies (Pvt) Ltd</strong>, I have gained exposure to the software, automation and electronics industry, further strengthening my interest in technology and innovation. I enjoy exploring new technologies, developing web-based applications, solving technical problems and independently expanding my knowledge through practical projects and research.
+                        Currently working at
+                        <strong>Alphatronic Technologies (Pvt) Ltd</strong>,
+                        I have gained exposure to the software, automation
+                        and electronics industry, further strengthening
+                        my interest in technology and innovation.
+                        I enjoy exploring new technologies, developing
+                        web-based applications, solving technical problems
+                        and independently expanding my knowledge through
+                        practical projects and research.
                     </p>
+
                     <p>
-                        Beyond my technical interests, I value communication, teamwork, creativity and continuous learning. I am particularly passionate about the intersection of <strong>AI and healthcare</strong>, with an interest in researching intelligent systems that could contribute to a better understanding of medical conditions and improve people's lives.
+                        Beyond my technical interests, I value
+                        communication, teamwork, creativity and
+                        continuous learning. I am particularly
+                        passionate about the intersection of
+                        <strong>AI and healthcare</strong>, with an
+                        interest in researching intelligent systems
+                        that could contribute to a better understanding
+                        of medical conditions and improve people's lives.
                     </p>
+
                     <p>
-                        My long-term ambition is to become a technology professional and researcher, combining advanced computing, intelligent software and innovative engineering to create meaningful technological contributions on an international scale.
+                        My long-term ambition is to become a technology
+                        professional and researcher, combining advanced
+                        computing, intelligent software and innovative
+                        engineering to create meaningful technological
+                        contributions on an international scale.
                     </p>
+
                     <div class="social-links">
-                        <a href="https://github.com/ilovenyc-stealth" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/minuka-sejitha-uduwana-b60015304/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+
+                        <a
+                            href="https://github.com/ilovenyc-stealth"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="GitHub"
+                        >
+                            <i class="fab fa-github"></i>
+                        </a>
+
+                        <a
+                            href="https://www.linkedin.com/in/minuka-sejitha-uduwana-b60015304/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="LinkedIn"
+                        >
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+
                     </div>
+
                 </div>
+
                 <div class="about-stats-grid">
+
                     <div class="about-stat-card">
                         <i class="fas fa-graduation-cap"></i>
                         <h4>Pearson BTEC HND</h4>
                         <p>Computing</p>
                     </div>
+
                     <div class="about-stat-card">
                         <i class="fas fa-certificate"></i>
                         <h4>Pearson Foundation</h4>
                         <p>Computing</p>
                     </div>
+
                     <div class="about-stat-card">
                         <i class="fas fa-language"></i>
                         <h4>Pearson Dip</h4>
                         <p>English</p>
                     </div>
+
                     <div class="about-stat-card">
                         <i class="fas fa-briefcase"></i>
                         <h4>Alphatronic</h4>
                         <p>Technologies (Pvt) Ltd</p>
                         <p>Sales Assistant</p>
                     </div>
+
                 </div>
+
             </div>
+
         </div>
+
     </section>
 
-    <!-- SKILLS -->
-    <section class="page" id="page-skills" style="background: var(--bg-secondary);">
+    <!-- ===== SKILLS ===== -->
+
+    <section
+        class="page"
+        id="page-skills"
+        style="background: var(--bg-secondary);"
+    >
+
         <div class="container">
+
             <div class="section-header">
+
                 <span class="badge">Skills</span>
+
                 <h2>My Toolbox</h2>
-                <p>Technical &amp; Soft Skills I Bring to Every project.</p>
+
+                <p>
+                    Technical &amp; Soft Skills I Bring to Every Project.
+                </p>
+
             </div>
+
             <div class="skills-grid" id="skillsGrid">
-                <!-- Injected by JS -->
+                <!-- Injected by JavaScript -->
             </div>
+
         </div>
+
     </section>
 
-    <!-- RESEARCH -->
+    <!-- ===== RESEARCH ===== -->
+
     <section class="page" id="page-research">
+
         <div class="container">
+
             <div class="section-header">
+
                 <span class="badge">Research Interests</span>
+
                 <h2>What Drives Me</h2>
-                <p>Areas of Technology I'm Deeply Curious About and Actively Exploring.</p>
+
+                <p>
+                    Areas of Technology I'm Deeply Curious
+                    About and Actively Exploring.
+                </p>
+
             </div>
+
             <div class="research-grid" id="researchGrid">
-                <!-- Injected by JS -->
+                <!-- Injected by JavaScript -->
             </div>
+
         </div>
+
     </section>
 
-    <!-- PROJECTS -->
+    <!-- ===== PROJECTS ===== -->
+
     <section class="page" id="page-projects">
+
         <div class="container">
+
             <div class="section-header">
+
                 <span class="badge">Portfolio</span>
+
                 <h2>Featured Projects</h2>
-                <p>Academic and Personal Projects that Showcase my Passion.</p>
+
+                <p>
+                    Academic and Personal Projects
+                    that Showcase my Passion.
+                </p>
+
             </div>
+
             <div class="project-filters" id="projectFilters">
-                <button class="active" data-filter="all">All</button>
-                <button data-filter="ai">AI/ML</button>
-                <button data-filter="mech">Mechatronics</button>
-                <button data-filter="health">Health Tech</button>
-                <button data-filter="web">Web Design/Software</button>
+
+                <button class="active" data-filter="all">
+                    All
+                </button>
+
+                <button data-filter="ai">
+                    AI/ML
+                </button>
+
+                <button data-filter="mech">
+                    Mechatronics
+                </button>
+
+                <button data-filter="health">
+                    Health Tech
+                </button>
+
+                <button data-filter="web">
+                    Web Design/Software
+                </button>
+
             </div>
+
             <div class="projects-grid" id="projectsGrid">
-                <!-- Injected by JS -->
+                <!-- Injected by JavaScript -->
             </div>
+
         </div>
+
     </section>
 
-    <!-- CONTACT -->
+    <!-- ===== CONTACT ===== -->
+
     <section class="page" id="page-contact">
+
         <div class="container">
+
             <div class="section-header">
+
                 <span class="badge">Contact</span>
+
                 <h2>Let's Connect</h2>
-                <p>Have a project or idea? Let's talk.</p>
+
+                <p>
+                    Have a project or idea? Let's talk.
+                </p>
+
             </div>
+
             <div class="contact-wrapper">
+
                 <div class="contact-info">
+
                     <h3>Get in touch</h3>
+
                     <p>
-                        I'm always open to discussing new projects, collaboration opportunities,
-                        or just having a chat about tech and innovation.
+                        I'm always open to discussing new projects,
+                        collaboration opportunities, or just having
+                        a chat about tech and innovation.
                     </p>
+
                     <div class="contact-item">
+
                         <i class="fas fa-envelope"></i>
+
                         <div class="details">
                             <h5>Email</h5>
                             <p>uminukasejitha@gmail.com</p>
                         </div>
+
                     </div>
+
                     <div class="contact-item">
+
                         <i class="fas fa-map-marker-alt"></i>
+
                         <div class="details">
                             <h5>Location</h5>
                             <p>Colombo, Sri Lanka</p>
                         </div>
+
                     </div>
+
                     <div class="contact-item">
+
                         <i class="fas fa-phone-alt"></i>
+
                         <div class="details">
                             <h5>Phone</h5>
                             <p>+94 77 324 7960</p>
                         </div>
+
                     </div>
+
                 </div>
 
                 <!-- ===== WEB3FORMS CONTACT FORM ===== -->
-                <form class="contact-form" id="contactForm" method="POST">
-                    <!-- Web3Forms access key -->
-                    <input type="hidden" name="access_key" value="dba6f6d4-1806-4963-ac1e-2a996fee0849" />
 
-                    <!-- Optional: redirect to a thank you page (you can change this later) -->
-                    <input type="hidden" name="redirect" value="https://your-domain.com/thank-you.html" />
+                <form
+                    class="contact-form"
+                    id="contactForm"
+                    method="POST"
+                >
+
+                    <input
+                        type="hidden"
+                        name="access_key"
+                        value="dba6f6d4-1806-4963-ac1e-2a996fee0849"
+                    />
 
                     <div class="form-group">
+
                         <label for="name">Your Name</label>
-                        <input type="text" id="name" name="name" placeholder="Your Name" required />
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Your Name"
+                            required
+                        />
+
                     </div>
+
                     <div class="form-group">
+
                         <label for="email">Email Address</label>
-                        <input type="email" id="email" name="email" placeholder="your@email.com" required />
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="your@email.com"
+                            required
+                        />
+
                     </div>
+
                     <div class="form-group">
+
                         <label for="message">Message</label>
-                        <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            placeholder="Tell me about your project..."
+                            required
+                        ></textarea>
+
                     </div>
-                    <!-- Honeypot spam protection (leave empty) -->
-                    <input type="checkbox" name="botcheck" style="display: none;" />
+
+                    <!-- Honeypot spam protection -->
+
+                    <input
+                        type="checkbox"
+                        name="botcheck"
+                        style="display: none;"
+                    />
+
                     <button type="submit" class="btn">
-                        <i class="fas fa-paper-plane"></i> Send Message
+
+                        <i class="fas fa-paper-plane"></i>
+
+                        Send Message
+
                     </button>
+
                 </form>
+
             </div>
+
         </div>
+
     </section>
 
     <!-- ===== FOOTER ===== -->
+
     <footer>
+
         <div class="container">
+
             <p>
-                &copy; 2026 <span class="highlight-text">Minuka Uduwana</span>. Developed by <span class="highlight-text">MaplyVision Labs</span>
+                &copy; 2026
+                <span class="highlight-text">Minuka Uduwana</span>.
+                Developed by
+                <span class="highlight-text">MaplyVision Labs</span>
             </p>
+
         </div>
+
     </footer>
 
     <!-- ===== JAVASCRIPT ===== -->
+
     <script>
+
         // ===== SKILLS DATA =====
+
         const skillsData = [
-            { name: 'Communication Skills', desc: 'Creatively Demonstrating Presentations and Speeches', icon: 'fas fa-microphone', level: 90 },
-            { name: 'Technical Curiosity', desc: 'Started searching for electronic components and what they\'re for', icon: 'fas fa-microchip', level: 100 },
-            { name: 'Problem Solving', desc: 'Identified a difficulty in managing the inventory manually at Alphatronic SL', icon: 'fas fa-lightbulb', level: 75 },
-            { name: 'Entrepreneurial Thinking', desc: 'Selling a QR based asset management system for the Panilkanda Tea Factory, SL', icon: 'fas fa-chart-line', level: 90 },
-            { name: 'Self Learning', desc: 'Keeping the components unorderly will drag down the staff\'s time efficiency at Alphatronic SL and arrange them orderly', icon: 'fas fa-book-open', level: 90 }
+
+            {
+                name: 'Communication Skills',
+                desc: 'Creatively Demonstrating Presentations and Speeches',
+                icon: 'fas fa-microphone',
+                level: 90
+            },
+
+            {
+                name: 'Technical Curiosity',
+                desc: 'Started searching for electronic components and what they\'re for',
+                icon: 'fas fa-microchip',
+                level: 100
+            },
+
+            {
+                name: 'Problem Solving',
+                desc: 'Identified a difficulty in managing the inventory manually at Alphatronic SL',
+                icon: 'fas fa-lightbulb',
+                level: 75
+            },
+
+            {
+                name: 'Entrepreneurial Thinking',
+                desc: 'Selling a QR based asset management system for the Panilkanda Tea Factory, SL',
+                icon: 'fas fa-chart-line',
+                level: 90
+            },
+
+            {
+                name: 'Self Learning',
+                desc: 'Keeping the components unorderly will drag down the staff\'s time efficiency at Alphatronic SL and arrange them orderly',
+                icon: 'fas fa-book-open',
+                level: 90
+            }
+
         ];
 
         // ===== RESEARCH DATA =====
+
         const researchData = [
+
             {
                 title: 'AI/ML in Healthcare',
                 desc: 'Exploring how artificial intelligence and machine learning can revolutionize diagnostics, patient care, and predictive analytics in the healthcare sector — especially in resource-constrained environments like Sri Lanka.',
                 icon: 'fas fa-heartbeat'
             },
+
             {
                 title: 'Electronics',
                 desc: 'Investigating modern electronic components, embedded systems, and sensor technologies that bridge the physical and digital worlds — from microcontrollers to advanced circuitry.',
                 icon: 'fas fa-bolt'
             },
+
             {
                 title: 'Futuristic Mechatronics',
                 desc: 'Merging mechanical engineering, electronics, and intelligent software to design next-generation robotic systems that automate complex tasks and improve quality of life.',
                 icon: 'fas fa-robot'
             }
+
         ];
 
         // ===== PROJECTS DATA =====
+
         const projectsData = [
+
             {
                 title: 'Panilkanda Tea Factory Machine Tracker',
-                desc: 'A QR‑based machine tracking system for tea factory operations. Scan QR codes to view real‑time machine details and status.',
+                desc: 'A QR-based machine tracking system for tea factory operations. Scan QR codes to view real-time machine details and status.',
                 category: 'web',
                 tags: ['QR Code', 'Machine Tracker', 'IoT'],
                 icon: 'fas fa-qrcode',
                 link: 'https://ilovenyc-stealth.github.io/panilkandatea/',
                 github: '#'
             },
+
             {
                 title: 'Minuka Uduwana Portfolio',
-                desc: 'A clean, Apple‑inspired portfolio website showcasing my projects, skills, and mission as a Computer Science student.',
+                desc: 'A clean, Apple-inspired portfolio website showcasing my projects, skills, and mission as a Computer Science student.',
                 category: 'web',
                 tags: ['Portfolio', 'Web Design', 'Responsive'],
                 icon: 'fas fa-user-astronaut',
                 link: 'https://ilovenyc-stealth.github.io/Minuka-Portfolio/',
                 github: '#'
             },
+
             {
                 title: 'AlphaTronic Assets',
                 desc: 'An inventory and asset management solution built for AlphaTronic SL to streamline component tracking, ordering, and workspace organization.',
@@ -1329,174 +1854,422 @@ and make a meaningful impact on people's lives.
                 link: 'https://ilovenyc-stealth.github.io/alphatronicassets/',
                 github: '#'
             }
+
         ];
 
-        // ===== RENDER FUNCTIONS =====
+        // ===== RENDER SKILLS =====
+
         function renderSkills() {
+
             const grid = document.getElementById('skillsGrid');
-            grid.innerHTML = skillsData.map((skill, index) => `
+
+            grid.innerHTML = skillsData.map(skill => `
+
                 <div class="skill-card">
+
                     <div class="skill-header">
+
                         <i class="${skill.icon}"></i>
+
                         <h4>${skill.name}</h4>
+
                     </div>
-                    <p style="color: var(--text-secondary); font-size: 0.88rem; margin-bottom: 14px; line-height: 1.6;">${skill.desc}</p>
+
+                    <p style="
+                        color: var(--text-secondary);
+                        font-size: 0.88rem;
+                        margin-bottom: 14px;
+                        line-height: 1.6;
+                    ">
+                        ${skill.desc}
+                    </p>
+
                     <div class="skill-bar">
-                        <div class="fill" data-level="${skill.level}" style="width: 0%;"></div>
+
+                        <div
+                            class="fill"
+                            data-level="${skill.level}"
+                            style="width: 0%;"
+                        ></div>
+
                     </div>
+
                     <div class="skill-label">
+
                         <span>${skill.level}%</span>
+
                     </div>
+
                 </div>
+
             `).join('');
 
             setTimeout(() => {
-                document.querySelectorAll('#skillsGrid .skill-bar .fill').forEach(bar => {
+
+                document.querySelectorAll(
+                    '#skillsGrid .skill-bar .fill'
+                ).forEach(bar => {
+
                     const level = bar.dataset.level;
+
                     bar.style.width = level + '%';
+
                 });
+
             }, 400);
+
         }
+
+        // ===== RENDER RESEARCH =====
 
         function renderResearch() {
+
             const grid = document.getElementById('researchGrid');
-            grid.innerHTML = researchData.map((item, index) => `
+
+            grid.innerHTML = researchData.map(item => `
+
                 <div class="research-card">
-                    <div class="research-icon"><i class="${item.icon}"></i></div>
+
+                    <div class="research-icon">
+
+                        <i class="${item.icon}"></i>
+
+                    </div>
+
                     <h4>${item.title}</h4>
+
                     <p>${item.desc}</p>
+
                 </div>
+
             `).join('');
+
         }
+
+        // ===== RENDER PROJECTS =====
 
         function renderProjects(filter = 'all') {
-            const grid = document.getElementById('projectsGrid');
-            const filtered = filter === 'all' ?
-                projectsData :
-                projectsData.filter(p => p.category === filter);
 
-            grid.innerHTML = filtered.map((project, index) => `
-                <div class="project-card" data-category="${project.category}">
+            const grid = document.getElementById('projectsGrid');
+
+            const filtered = filter === 'all'
+                ? projectsData
+                : projectsData.filter(
+                    project => project.category === filter
+                );
+
+            grid.innerHTML = filtered.map(project => `
+
+                <div
+                    class="project-card"
+                    data-category="${project.category}"
+                >
+
                     <div class="project-thumb">
+
                         <i class="${project.icon}"></i>
+
                         <div class="overlay">
-                            <a href="${project.link}" target="_blank" class="btn btn-sm" style="pointer-events: auto;">View Project</a>
+
+                            <a
+                                href="${project.link}"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="btn btn-sm"
+                                style="pointer-events: auto;"
+                            >
+                                View Project
+                            </a>
+
                         </div>
+
                     </div>
+
                     <div class="project-body">
+
                         <div class="tags">
-                            ${project.tags.map(tag => `<span>${tag}</span>`).join('')}
+
+                            ${project.tags.map(
+                                tag => `<span>${tag}</span>`
+                            ).join('')}
+
                         </div>
+
                         <h4>${project.title}</h4>
+
                         <p>${project.desc}</p>
+
                         <div class="project-links">
-                            <a href="${project.link}" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+
+                            <a
+                                href="${project.link}"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+
+                                <i class="fas fa-external-link-alt"></i>
+
+                                Live Demo
+
+                            </a>
+
                         </div>
+
                     </div>
+
                 </div>
-            `).join('') || `<p style="text-align:center;color:var(--text-muted);grid-column:1/-1;">No projects in this category yet.</p>`;
+
+            `).join('') || `
+
+                <p style="
+                    text-align: center;
+                    color: var(--text-muted);
+                    grid-column: 1/-1;
+                ">
+                    No projects in this category yet.
+                </p>
+
+            `;
+
         }
+
+        // ===== NAVIGATION VARIABLES =====
+
+        const hamburger = document.getElementById('hamburger');
+
+        const navLinks = document.getElementById('navLinks');
 
         // ===== PAGE ROUTING =====
-        function navigateTo(pageId) {
-            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
-            const target = document.getElementById('page-' + pageId);
-            if (target) target.classList.add('active');
 
-            document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
-            const navLink = document.querySelector(`.nav-links a[data-page="${pageId}"]`);
-            if (navLink) navLink.classList.add('active');
+        function navigateTo(pageId) {
+
+            const target = document.getElementById(
+                'page-' + pageId
+            );
+
+            if (!target) {
+                return;
+            }
+
+            document.querySelectorAll('.page').forEach(page => {
+
+                page.classList.remove('active');
+
+            });
+
+            target.classList.add('active');
+
+            document.querySelectorAll(
+                '.nav-links a'
+            ).forEach(link => {
+
+                link.classList.remove('active');
+
+            });
+
+            const navLink = document.querySelector(
+                `.nav-links a[data-page="${pageId}"]`
+            );
+
+            if (navLink) {
+
+                navLink.classList.add('active');
+
+            }
 
             hamburger.classList.remove('active');
+
             navLinks.classList.remove('open');
-            window.scrollTo({ top: 0, behavior: 'smooth' });
+
+            window.scrollTo({
+
+                top: 0,
+
+                behavior: 'smooth'
+
+            });
+
         }
 
-        // ===== EVENT LISTENERS =====
-        document.querySelectorAll('.nav-links a, .logo, .btn[data-page]').forEach(el => {
-            el.addEventListener('click', (e) => {
-                const page = el.dataset.page;
+        // ===== NAVIGATION EVENT LISTENERS =====
+
+        document.querySelectorAll(
+            '.nav-links a, .logo, .btn[data-page]'
+        ).forEach(element => {
+
+            element.addEventListener('click', event => {
+
+                const page = element.dataset.page;
+
                 if (page) {
-                    e.preventDefault();
+
+                    event.preventDefault();
+
                     navigateTo(page);
+
                 }
+
             });
+
         });
 
-        document.getElementById('projectFilters').addEventListener('click', (e) => {
-            if (e.target.tagName === 'BUTTON') {
-                document.querySelectorAll('#projectFilters button').forEach(btn => btn.classList.remove('active'));
-                e.target.classList.add('active');
-                renderProjects(e.target.dataset.filter);
+        // ===== PROJECT FILTERS =====
+
+        document.getElementById(
+            'projectFilters'
+        ).addEventListener('click', event => {
+
+            if (event.target.tagName === 'BUTTON') {
+
+                document.querySelectorAll(
+                    '#projectFilters button'
+                ).forEach(button => {
+
+                    button.classList.remove('active');
+
+                });
+
+                event.target.classList.add('active');
+
+                renderProjects(event.target.dataset.filter);
+
             }
+
         });
 
-        // ===== CONTACT FORM (Web3Forms) =====
-        document.getElementById('contactForm').addEventListener('submit', async (e) => {
-            e.preventDefault();
-            const form = e.target;
+        // ===== CONTACT FORM (WEB3FORMS) =====
+
+        document.getElementById(
+            'contactForm'
+        ).addEventListener('submit', async event => {
+
+            event.preventDefault();
+
+            const form = event.target;
+
             const btn = form.querySelector('.btn');
+
             const originalText = btn.innerHTML;
 
-            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+            btn.innerHTML = `
+                <i class="fas fa-spinner fa-spin"></i>
+                Sending...
+            `;
+
             btn.disabled = true;
 
             try {
+
                 const formData = new FormData(form);
-                const response = await fetch('https://api.web3forms.com/submit', {
-                    method: 'POST',
-                    body: formData
-                });
+
+                const response = await fetch(
+                    'https://api.web3forms.com/submit',
+                    {
+                        method: 'POST',
+                        body: formData
+                    }
+                );
 
                 const data = await response.json();
 
                 if (data.success) {
-                    btn.innerHTML = '<i class="fas fa-check"></i> Message Sent!';
-                    btn.style.background = 'linear-gradient(135deg, #34c759, #28a745)';
+
+                    btn.innerHTML = `
+                        <i class="fas fa-check"></i>
+                        Message Sent!
+                    `;
+
+                    btn.style.background =
+                        'linear-gradient(135deg, #34c759, #28a745)';
+
                     form.reset();
+
                     setTimeout(() => {
+
                         btn.innerHTML = originalText;
+
                         btn.style.background = '';
+
                         btn.disabled = false;
+
                     }, 3000);
+
                 } else {
-                    throw new Error(data.message || 'Web3Forms error');
+
+                    throw new Error(
+                        data.message || 'Web3Forms error'
+                    );
+
                 }
+
             } catch (error) {
-                console.error('Form submission error:', error);
-                btn.innerHTML = '<i class="fas fa-exclamation-triangle"></i> Oops! Try again.';
-                btn.style.background = 'linear-gradient(135deg, #ff3b30, #dc2626)';
+
+                console.error(
+                    'Form submission error:',
+                    error
+                );
+
+                btn.innerHTML = `
+                    <i class="fas fa-exclamation-triangle"></i>
+                    Oops! Try again.
+                `;
+
+                btn.style.background =
+                    'linear-gradient(135deg, #ff3b30, #dc2626)';
+
                 setTimeout(() => {
+
                     btn.innerHTML = originalText;
+
                     btn.style.background = '';
+
                     btn.disabled = false;
+
                 }, 3000);
+
             }
+
         });
 
-        const hamburger = document.getElementById('hamburger');
-        const navLinks = document.getElementById('navLinks');
+        // ===== MOBILE NAVIGATION =====
 
         hamburger.addEventListener('click', () => {
+
             hamburger.classList.toggle('active');
+
             navLinks.classList.toggle('open');
+
         });
 
-        document.querySelectorAll('.nav-links a').forEach(link => {
+        document.querySelectorAll(
+            '.nav-links a'
+        ).forEach(link => {
+
             link.addEventListener('click', () => {
+
                 hamburger.classList.remove('active');
+
                 navLinks.classList.remove('open');
+
             });
+
         });
 
-        // ===== INIT =====
+        // ===== INITIALIZATION =====
+
         renderSkills();
+
         renderResearch();
+
         renderProjects('all');
+
         navigateTo('home');
 
-        console.log('🍎 Apple-inspired portfolio loaded with Web3Forms!');
-        console.log('📧 Web3Forms access key set.');
+        console.log(
+            'Apple-inspired portfolio loaded with Web3Forms!'
+        );
+
     </script>
+
 </body>
 </html>
